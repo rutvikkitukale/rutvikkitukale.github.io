@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rutvik Kitukale – Java Backend Developer</title>
+<meta name="description" content="Rutvik Kitukale, Java and Spring Boot backend developer in Pune. Experience, skills, projects and resume.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#EEF2F0; --surface:#E1E9E6; --ink:#13222B; --muted:#4B5F67; --accent:#0B6B5B; --accent-ink:#FFFFFF; --line:#C4D1CD; --accent2:#4A3FB0; --amber:#8A5A00; --tint1:#DDEFE9; --tint2:#E6E3F6; --tint3:#F5ECD6;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0F1A1F; --surface:#17262D; --ink:#E6EEEC; --muted:#9DB0B3; --accent:#4FC3A8; --accent-ink:#0F1A1F; --line:#2A3C44; --accent2:#A79BFF; --amber:#F0B45A; --tint1:#13302B; --tint2:#221E40; --tint3:#2D2918; color-scheme:dark;}
+}
+:root[data-theme="dark"]{--bg:#0F1A1F; --surface:#17262D; --ink:#E6EEEC; --muted:#9DB0B3; --accent:#4FC3A8; --accent-ink:#0F1A1F; --line:#2A3C44; --accent2:#A79BFF; --amber:#F0B45A; --tint1:#13302B; --tint2:#221E40; --tint3:#2D2918; color-scheme:dark;}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 4.5rem);scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 "IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.5rem}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:2px}
+h1,h2,h3{font-family:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;line-height:1.1;margin:0}
+.mono{font-family:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace}
+
+header.hero{padding:5rem 0 4rem;border-bottom:1px solid var(--line)}
+.hero h1{font-size:clamp(2rem,6vw,3.5rem);font-weight:800;letter-spacing:-0.02em}
+.hero .role{font-size:clamp(1.15rem,2.6vw,1.5rem);margin:1.25rem 0 0;max-width:34rem;font-weight:500;font-family:"Bricolage Grotesque",system-ui,sans-serif}
+.hero .intro{max-width:40rem;color:var(--muted);margin:1.25rem 0 2rem}
+.links{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{display:inline-block;padding:.7rem 1.2rem;border:1.5px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:500;border-radius:6px}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn:hover{background:var(--surface)}
+.btn.primary:hover{filter:brightness(1.08);background:var(--accent)}
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.navin{display:flex;align-items:center;gap:1rem;padding-top:.6rem;padding-bottom:.6rem}
+.brand{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:800;color:var(--ink);text-decoration:none;white-space:nowrap}
+.navin ul{list-style:none;margin:0;padding:0;display:flex;gap:.70rem;overflow-x:auto;flex:1;scrollbar-width:none}
+.navin ul a{display:block;padding:.4rem .7rem;color:var(--ink);text-decoration:none;border-radius:6px;font-weight:500;font-size:.95rem;white-space:nowrap}
+.navin ul a:hover{background:var(--surface)}
+.theme{background:none;border:1.5px solid var(--line);color:var(--ink);border-radius:6px;padding:.35rem .7rem;font:inherit;font-size:.9rem;cursor:pointer;flex:none}
+@media (max-width:40rem){.brand{display:none}}
+.navbtn{flex:none;padding:.35rem .8rem;font-size:.9rem;white-space:nowrap}
+
+section{padding:4rem 0;border-bottom:1px solid var(--line)}
+section>.wrap>h2{font-size:clamp(1.7rem,4vw,2.4rem);margin-bottom:2rem;letter-spacing:-0.02em}
+
+.project{display:grid;grid-template-columns:minmax(0,1fr);gap:1rem;padding:2rem 0;border-top:1px solid var(--line)}
+.project:first-of-type{border-top:0;padding-top:0}
+.project h3{font-size:1.5rem}
+.stack{color:var(--muted);font-size:.9rem;margin:.35rem 0 0}
+.project ul{margin:0;padding-left:1.15rem;max-width:44rem}
+.desc{margin:0;max-width:44rem;color:var(--muted)}
+.tag{display:inline-block;margin:0 0 .6rem;padding:.2rem .65rem;border:1.5px solid var(--accent);color:var(--accent);border-radius:999px;font-size:.85rem;font-weight:500}
+@media (min-width:48rem){
+  .project{grid-template-columns:minmax(0,16rem) minmax(0,1fr);column-gap:3rem;row-gap:1rem;align-items:start}
+  .project>div:first-child{grid-column:1;grid-row:1 / span 2}
+  .project>.desc,.project>ul{grid-column:2}
+}
+.loc{margin:1.25rem 0 0;color:var(--muted);font-weight:500}
+.openwork{margin:.75rem 0 0}
+.about p{max-width:60rem;margin:0 0 1.1rem}
+.about p.focus{color:var(--muted)}
+.project .chips{list-style:none;padding:0;max-width:none;display:flex;flex-wrap:wrap;gap:.4rem;margin:.9rem 0 0}
+.project .chips li{margin:0;padding:.2rem .6rem;background:var(--surface);border:1px solid var(--line);border-radius:6px;font-size:.85rem;line-height:1.5}
+@media (min-width:48rem){
+  section.split>.wrap,footer>.wrap{display:grid;grid-template-columns:minmax(0,16rem) minmax(0,1fr);column-gap:3rem;align-items:start}
+  section.split>.wrap>*:not(h2),footer>.wrap>*:not(h2){grid-column:2}
+  section.split>.wrap>h2,footer>.wrap>h2{grid-column:1;margin:0}
+}
+.phone{margin-top:1rem;display:flex;flex-wrap:wrap;align-items:center;gap:.75rem}
+button.btn{font:inherit;background:none;cursor:pointer}
+.hero{background:linear-gradient(135deg,var(--tint1),var(--tint2))}
+.hero .role{color:var(--accent2)}
+#work{background:var(--tint1)}
+#skills{background:var(--tint2)}
+footer{background:var(--tint3)}
+.btn.primary,.btn.primary:hover{background:linear-gradient(135deg,var(--accent),var(--accent2));border-color:transparent;color:var(--accent-ink)}
+.navin ul a:hover{background:var(--tint1)}
+.project .chips li{background:var(--bg)}
+.project .chips li:nth-child(3n+2){color:var(--accent2);border-color:var(--accent2)}
+.project .chips li:nth-child(3n){color:var(--amber);border-color:var(--amber)}
+.tag{background:var(--bg)}
+dl.skills dt{color:var(--accent2)}
+.two h3,.job h3{color:var(--accent)}
+.project li{margin:.35rem 0}
+
+.cron{width:100%;border-collapse:collapse;font-size:.92rem;margin-top:.5rem}
+.cron caption{text-align:left;color:var(--muted);padding-bottom:.6rem;font-size:.9rem}
+.cron th,.cron td{text-align:left;padding:.6rem .75rem;border-bottom:1px solid var(--line);vertical-align:top}
+.cron th{font-weight:500;color:var(--muted)}
+.cron td:first-child{white-space:nowrap}
+.cron tr.chain td:first-child{box-shadow:inset 3px 0 0 var(--accent)}
+.scroll{overflow-x:auto;background:var(--surface);border-radius:8px;padding:1rem 1rem .5rem}
+
+.job{max-width:46rem}
+.job .when{color:var(--muted);margin:.4rem 0 1rem}
+.job ul{padding-left:1.15rem;margin:0}
+.job li{margin:.5rem 0}
+
+dl.skills{display:grid;grid-template-columns:minmax(0,11rem) minmax(0,1fr);gap:.9rem 1.5rem;margin:0}
+dl.skills dt{font-weight:500}
+dl.skills dd{margin:0;color:var(--muted)}
+@media (max-width:40rem){dl.skills{grid-template-columns:1fr;gap:.15rem}dl.skills dd{margin-bottom:.8rem}}
+
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:2rem}
+.two h3{font-size:1.2rem;margin-bottom:.5rem}
+.two p{margin:0;color:var(--muted)}
+
+footer{padding:4rem 0 3rem}
+footer h2{font-size:clamp(1.7rem,4vw,2.4rem);margin-bottom:1rem}
+footer p{max-width:34rem;color:var(--muted);margin:0 0 1.5rem}
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="Page sections">
+  <div class="wrap navin">
+    <a class="brand" href="#top">Rutvik Kitukale</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#work">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="btn primary navbtn" href="Rutvik_Kitukale_Java_Developer.pdf" target="_blank" rel="noopener" download="Rutvik_Kitukale_Java_Developer.pdf">Resume (PDF)</a>
+    <button class="theme" id="theme" type="button" aria-label="Switch colour theme">Theme</button>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>Rutvik Kitukale</h1>
+    <p class="loc">Based in Pune, Maharashtra</p>
+    <p class="openwork"><span class="tag">Open to in-office, hybrid and remote roles</span></p>
+    <p class="role">Java backend developer building Spring Boot APIs and data pipelines.</p>
+    <p class="intro">I work on the backend of a stock-market analytics platform in Pune: the REST APIs behind its website, mobile app and admin panel, and the scheduled jobs that keep data for 1,600+ stocks current. I&rsquo;m looking for a Java / Spring Boot backend role.</p>
+    <div class="links">
+      <a class="btn primary" href="mailto:rutvikkitukale@gmail.com">Email me</a>
+      <a class="btn" href="Rutvik_Kitukale_Java_Developer.pdf" target="_blank" rel="noopener" download="Rutvik_Kitukale_Java_Developer.pdf">Download resume (PDF)</a>
+      <a class="btn" href="https://github.com/rutvikkitukale">GitHub</a>
+      <a class="btn" href="https://linkedin.com/in/rutvik-kitukale-7a719021a">LinkedIn</a>
+    </div>
+  </div>
+</header>
+
+<section id="about" class="about">
+  <div class="wrap">
+    <h2>About</h2>
+    <p>I&rsquo;m a detail-oriented Java developer with over a year of experience building production Spring Boot services for a stock-market analytics platform. I like turning requirements into clean, layered code: REST APIs that are validated and secured, SQL that stays fast, and scheduled jobs that run reliably on their own.</p>
+    <p>My foundation is Java, Spring, Spring Boot, Hibernate and microservices, along with Servlets, JSP, JDBC, HTML, CSS, JavaScript and ReactJS, so I can work across the stack when a project needs it. I&rsquo;m passionate about building efficient, user-friendly web applications and I keep improving my backend and full-stack skills through real projects and problem-solving.</p>
+    <p class="focus">Day to day I work with Java, Spring Boot, MySQL and Oracle, using object-oriented design and solid exception handling. I&rsquo;m looking for opportunities in Java development, software engineering and web application development, where I can bring my problem-solving skills to a dynamic IT team.</p>
+    <p>I&rsquo;m always happy to connect with people in tech, so feel free to get in touch.</p>
+  </div>
+</section>
+
+<section id="experience" class="split">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <div class="job">
+      <h3>Java Developer, BossInvestor Analytics Solutions</h3>
+      <p class="when">Oct 2025 to present, Pune</p>
+      <ul>
+        <li>Built 40+ Spring Boot REST APIs serving the company website, mobile app and admin panel.</li>
+        <li>Automated scheduled data ingestion for 1,600+ stocks from a third-party API into MySQL.</li>
+        <li>Organised the backend into modular layers with input validation, optimised SQL queries and third-party integrations (market data, Razorpay). Tested APIs in Postman; used Git, GitHub and Maven.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="split">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <dl class="skills">
+      <dt>Languages</dt><dd>Java (Core Java, OOP), SQL, JavaScript, HTML, CSS</dd>
+      <dt>Frameworks</dt><dd>Spring, Spring Boot, Spring MVC, Hibernate (ORM), ReactJS, Bootstrap</dd>
+      <dt>Java web</dt><dd>JDBC, Servlets, JSP, RESTful web services</dd>
+      <dt>Databases</dt><dd>MySQL, Oracle</dd>
+      <dt>Integrations</dt><dd>Razorpay, Spring @Scheduled, cron jobs, JSON, XML, Bearer Token and API key authentication</dd>
+      <dt>Architecture</dt><dd>Layered architecture, MVC, microservices, data pipelines, SQL query optimisation, exception handling, data validation</dd>
+      <dt>Tools</dt><dd>IntelliJ IDEA, Eclipse, VS Code, Maven, Git, GitHub, Postman, AWS (basics)</dd>
+    </dl>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <h2>Projects</h2>
+
+    <article class="project">
+      <div>
+        <span class="tag">Current company project</span>
+        <h3>Automated stock data feeder pipeline</h3>
+        <ul class="chips" aria-label="Tech stack"><li>Java</li><li>Spring Boot</li><li>Spring @Scheduled</li><li>Cron jobs</li><li>MySQL</li><li>SQL</li><li>Third-party API</li><li>Maven</li><li>Git</li><li>GitHub</li></ul>
+      </div>
+      <p class="desc">A stock platform is only as good as its data. I built the scheduled backend jobs that fetch market data from a third-party API, process it and store it in MySQL, so every stock the platform covers stays up to date without anyone running anything by hand.</p>
+      <ul>
+        <li>Daily price runs take about 20 minutes and handle 20+ fields per record. Weekly valuation and quarterly runs are scheduled alongside them with Spring @Scheduled and cron jobs.</li>
+        <li>Quarterly financial loads take about an hour per run, and yearly loads write across multiple MySQL tables.</li>
+        <li>Monthly technical indicator calculations are sequenced to start only after the quarterly sourcing completes, and the results are stored for the data feeder application.</li>
+      </ul>
+    </article>
+
+    <article class="project">
+      <div>
+        <span class="tag">Current company project</span>
+        <h3>Backend REST APIs for web, mobile and admin</h3>
+        <ul class="chips" aria-label="Tech stack"><li>Java</li><li>Spring Boot</li><li>REST APIs</li><li>MySQL</li><li>Razorpay</li><li>Bearer Token auth</li><li>API key validation</li><li>JSON</li><li>Postman</li><li>Maven</li><li>Git</li><li>GitHub</li></ul>
+      </div>
+      <p class="desc">The core backend of the platform: one set of Spring Boot APIs that the company website, the mobile app and the internal admin panel all rely on. It covers what users see (stock lists, pricing, subscriptions, payments) and the tools the team uses to keep the data clean.</p>
+      <ul>
+        <li>Delivered APIs for stock listings by strategy and portfolio, pricing and subscriptions, plus Razorpay payment gateway integration.</li>
+        <li>Built historical price endpoints with date-range queries and multi-symbol requests for live backtesting.</li>
+        <li>Built admin tools for date correction, duplicate-record deletion, reports, emailed reports and UAT-to-production data transfer.</li>
+        <li>Secured endpoints with Bearer Token authentication and API key validation.</li>
+      </ul>
+    </article>
+
+    <article class="project">
+      <div>
+        <h3>ShopSphere, an e-commerce web application</h3>
+        <ul class="chips" aria-label="Tech stack"><li>Java</li><li>Spring Boot</li><li>Spring</li><li>REST APIs</li><li>Oracle</li><li>Maven</li><li>HTML</li><li>CSS</li><li>Bootstrap</li></ul>
+      </div>
+      <p class="desc">A full-stack e-commerce project I built while training in Java full stack development. It follows the same layered approach I use at work: REST controllers, validation and exception handling, and an Oracle database behind them.</p>
+      <ul>
+        <li>Built a responsive e-commerce platform with RESTful APIs for user authentication, product management, cart and order processing.</li>
+        <li>Implemented CRUD operations for product and order entities, with validation and exception handling.</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+
+
+<section id="education" class="split">
+  <div class="wrap">
+    <h2>Education</h2>
+    <div class="two">
+      <div>
+        <h3>B.Tech, Electronics and Telecommunication Engineering</h3>
+        <p>Government College of Engineering, Yavatmal. 2024, CGPA 7.76.</p>
+      </div>
+      <div>
+        <h3>Java Full Stack Development</h3>
+        <p>Naresh i Technologies, Hyderabad. 2025.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <p>I&rsquo;m open to Java and Spring Boot backend roles. Email is the quickest way to reach me.</p>
+    <div class="links">
+      <a class="btn primary" href="mailto:rutvikkitukale@gmail.com">rutvikkitukale@gmail.com</a>
+      <a class="btn" href="Rutvik_Kitukale_Java_Developer.pdf" target="_blank" rel="noopener" download="Rutvik_Kitukale_Java_Developer.pdf">Download resume (PDF)</a>
+      <a class="btn" href="https://linkedin.com/in/rutvik-kitukale-7a719021a">LinkedIn</a>
+      <a class="btn" href="https://github.com/rutvikkitukale">GitHub</a>
+    </div>
+    <div class="phone" id="phone"></div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var root=document.documentElement,btn=document.getElementById('theme');
+  var dark=window.matchMedia('(prefers-color-scheme: dark)').matches;
+  btn.addEventListener('click',function(){
+    dark=!dark;
+    root.setAttribute('data-theme',dark?'dark':'light');
+  });
+})();
+</script>
+<script>
+(function(){
+  var box=document.getElementById('phone');
+  var num=['+91','93706','98237'].join(' ');
+  function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e}
+  function btn(label,cls,fn){var b=el('button',cls,label);b.type='button';b.addEventListener('click',fn);return b}
+  function step0(){box.textContent='';box.appendChild(btn('Show phone number','btn',step1))}
+  function step1(){
+    box.textContent='';
+    box.appendChild(el('span','','Show Rutvik\u2019s phone number?'));
+    var yes=btn('Yes, show it','btn primary',step2);
+    box.appendChild(yes);
+    box.appendChild(btn('Cancel','btn',step0));
+    yes.focus();
+  }
+  function step2(){
+    box.textContent='';
+    var a=el('a','btn primary',num);
+    a.href='tel:'+num.replace(/ /g,'');
+    box.appendChild(a);
+  }
+  step0();
+})();
+</script>
+</body>
+</html>
